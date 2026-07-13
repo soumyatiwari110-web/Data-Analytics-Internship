@@ -24,3 +24,33 @@ Superstore Sales Dataset (Kaggle) — 9,994 retail orders with sales, profit, cu
 
 ### 👤 Author
 Soumya Tiwari — Data Analytics Intern @ ApexPlanet Software Pvt. Ltd.
+
+
+---
+
+## 📊 Task 2 — SQL for Data Extraction
+
+### 📌 Objective
+Master SQL queries for data extraction and analysis by integrating SQL with Python for automated business insights.
+
+### 🛠️ What Was Done
+- Set up a **SQLite database** and loaded the cleaned Superstore dataset into it
+- Practiced SQL fundamentals: `SELECT`, `WHERE`, `ORDER BY`, `LIMIT`, `GROUP BY`, `HAVING`, `JOIN`
+- Explored advanced SQL: **Subqueries**, **CTEs (WITH clause)**, **Window Functions (RANK)**, and **Views**
+- Integrated Python with SQLite using **SQLAlchemy** and ran queries directly in Jupyter using `pandas.read_sql()`
+- Answered **10 business questions** using SQL queries
+
+### 🔍 Sample Business Questions Answered
+- What are the top 5 products by sales?
+- Which region has the highest profit margin?
+- Which sub-categories are operating at a loss?
+- Who are the repeat customers (more than 5 orders)?
+- What is the year-over-year sales growth?
+
+### 📁 Deliverables
+- `notebooks/04_SQL.ipynb` — Python + SQL integration notebook
+- `scripts/queries.sql` — All SQL queries used in this task
+- `data/processed/superstore.db` — SQLite database
+
+### 🛠️ Tech Stack Added
+SQLite, SQLAlchemy
