@@ -149,4 +149,4 @@ ORDER BY Avg_Discount DESC;
 SELECT "Order Year", SUM(Sales) AS Total_Sales
 FROM orders
 GROUP BY "Order Year"
-ORDER BY "Order Year";
+ORDER BY "Order Year";0
