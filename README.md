@@ -54,3 +54,31 @@ Master SQL queries for data extraction and analysis by integrating SQL with Pyth
 
 ### 🛠️ Tech Stack Added
 SQLite, SQLAlchemy
+
+
+
+---
+
+## 📈 Task 3 — Data Visualization & Dashboarding
+
+### 📌 Objective
+Build an interactive executive dashboard to visualize key business metrics from the Superstore Sales dataset.
+
+### 🛠️ What Was Done
+- Connected the cleaned dataset to **Power BI Desktop**
+- Built an executive dashboard with:
+  - 4 KPI Cards: Total Sales, Total Orders, Total Profit, Total Customers
+  - Sales Trend line chart (Year-Month wise)
+  - Category breakdown (donut chart)
+  - Geographic map showing state-wise sales
+  - Top 10 Products by Sales (bar chart)
+  - Interactive filter panel (Region, Category, Date Range slicer)
+
+### 📁 Deliverables
+- `dashboards/Superstore_Dashboard.pbix` — Power BI dashboard file
+- `images/dashboard_screenshot.png` — Dashboard preview screenshot
+
+### 🛠️ Tech Stack Added
+Power BI Desktop
+
+> Note: Dashboard was built and saved as a `.pbix` file. Publishing to Power BI Service requires a work/school email account, which wasn't available; the dashboard file and screenshot are provided instead for full visibility.
