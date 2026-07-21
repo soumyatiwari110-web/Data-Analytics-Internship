@@ -82,3 +82,62 @@ Build an interactive executive dashboard to visualize key business metrics from 
 Power BI Desktop
 
 > Note: Dashboard was built and saved as a `.pbix` file. Publishing to Power BI Service requires a work/school email account, which wasn't available; the dashboard file and screenshot are provided instead for full visibility.
+
+
+
+# Task 4: Advanced Analytics & Statistical Modeling
+
+## 📌 Objective
+Apply statistical analysis and basic predictive modeling techniques on the Superstore Sales dataset to derive deeper, data-driven business insights.
+
+## 📂 Notebook
+`notebooks/05_Advanced_Analytics.ipynb`
+
+## 🔍 What This Task Covers
+
+### 1. Statistical Analysis
+- Descriptive statistics (mean, median, mode, standard deviation, skewness) for Sales and Profit
+- Hypothesis testing:
+  - **T-test**: Compared average Sales between Consumer and Corporate segments
+  - **Chi-square test**: Checked relationship between Segment and Category
+- 95% Confidence Interval for mean Sales
+- Statistical findings documented with business implications
+
+### 2. Time Series Analysis
+- Converted Order Date into time series format
+- Resampled data to monthly sales
+- Decomposed the series into **Trend, Seasonality, and Residuals**
+- Built a simple **3-month Moving Average** forecast
+
+### 3. Customer Segmentation (Clustering)
+- Aggregated data at the customer level (Sales, Profit, Orders, Quantity)
+- Scaled features using **StandardScaler**
+- Determined optimal number of clusters using the **Elbow Method**
+- Applied **K-Means Clustering** (K = 4)
+- Visualized clusters in 2D using **PCA**
+- Profiled each segment with business recommendations:
+  - VIP / High-Value Customers
+  - Frequent Bulk Buyers
+  - Regular/Steady Customers
+  - Low-Engagement/At-Risk Customers
+
+### 4. Predictive Model
+- Built a **Linear Regression** model to predict Sales
+- Evaluated model performance using **R², MAE, and RMSE**
+- Identified the **top 3 most important features** influencing predictions
+
+## 🛠️ Tools & Libraries
+- Python, Pandas, NumPy
+- Matplotlib, Seaborn
+- SciPy (statistical tests)
+- Statsmodels (time series decomposition)
+- Scikit-learn (clustering, regression)
+
+## 💡 Key Insights
+- Sales data is highly right-skewed, meaning a small number of large orders drive the average up.
+- No statistically significant difference in sales between Consumer and Corporate segments.
+- Customers can be grouped into 4 meaningful segments based on purchasing behavior.
+- Sales is only weakly explained by Quantity, Discount, and Category alone (R² = 0.08), suggesting other factors (e.g., product-level details, seasonality) play a larger role.
+
+## 🔗 Related
+- [Task 3: Power BI Dashboard](./dashboards/Superstore_Dashboard.pbix)
