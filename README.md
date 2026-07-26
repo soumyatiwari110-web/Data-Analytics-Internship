@@ -141,3 +141,51 @@ Apply statistical analysis and basic predictive modeling techniques on the Super
 
 ## 🔗 Related
 - [Task 3: Power BI Dashboard](./dashboards/Superstore_Dashboard.pbix)
+
+
+# Task 5: Final Report, Automation & Presentation
+
+## 📌 Objective
+Consolidate the entire project into a polished executive report, automate the data pipeline, and finalize the repository for submission.
+
+## 📂 Files
+- `reports/Executive_Summary_Report.docx` / `.pdf` — 2-page business summary report
+- `scripts/automate_pipeline.py` — automated data pipeline script
+- `reports/Superstore_Report.xlsx` — automated Excel output (Cleaned Data, KPIs, Category Summary)
+
+## 🔍 What This Task Covers
+
+### 1. Executive Summary Report
+A 2-page business report built directly from the project's findings:
+- Executive summary of the full workflow (data cleaning → SQL → dashboard → statistics → clustering → prediction)
+- Power BI dashboard screenshot
+- Top 5 data-driven insights (sales trend, category profitability, discounting impact, customer segments, hypothesis test results)
+- Key business metrics table (Total Sales, Orders, Profit, Customers)
+- 4 actionable business recommendations
+
+### 2. Automated Data Pipeline
+A single Python script (`automate_pipeline.py`) that:
+- Loads the raw Superstore CSV
+- Cleans the data (datetime conversion, feature engineering: Order Year, Order Month, Shipping Days; removes duplicates)
+- Saves the processed dataset to `data/processed/`
+- Calculates key KPIs (Total Sales, Orders, Profit, Customers, Avg Order Value)
+- Exports the cleaned data, KPIs, and a category-wise summary into a multi-sheet Excel report (`Superstore_Report.xlsx`)
+
+**Run the pipeline:**
+```bash
+cd scripts
+python automate_pipeline.py
+```
+
+### 3. Final Submission
+- Repository cleaned and finalized with a complete `requirements.txt`
+- Final commit tagged as **v1.0.0**
+
+## 🛠️ Tools & Libraries
+- Python, Pandas
+- OpenPyXL (Excel export)
+- python-docx (report generation)
+
+## 🔗 Related
+- [Task 3: Power BI Dashboard](./dashboards/Superstore_Dashboard.pbix)
+- [Task 4: Advanced Analytics Notebook](./notebooks/05_Advanced_Analytics.ipynb)
